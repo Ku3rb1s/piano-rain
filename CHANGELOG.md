@@ -1,5 +1,8 @@
 # Neuerungen
 
+## 1.1.6 – 29.11.2026
+- Statistik über mehrere Geräte zählt dieses Gerät mit
+
 ## 1.1.5 – 28.11.2026
 - Töne stellst du jetzt einmal in der Jukebox ein – für alle Spiele
 
